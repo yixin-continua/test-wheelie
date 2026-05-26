@@ -1,0 +1,12 @@
+{
+  "name": "test-wheelie",
+  "version": "1.0.0",
+  "description": "Test project for Wheelie CLI",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["wheelie", "test"],
+  "author": "yixin-continua",
+  "license": "MIT"
+}
