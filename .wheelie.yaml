@@ -1,0 +1,18 @@
+# Wheelie configuration for test-wheelie
+project:
+  name: test-wheelie
+  description: Test project for Wheelie CLI workflows
+  owner: yixin-continua
+
+validation:
+  lanes:
+    - name: build
+      command: "npm run build"
+      required: true
+    - name: test
+      command: "npm test"
+      required: false
+
+submission:
+  require_validation: true
+  require_review: false
